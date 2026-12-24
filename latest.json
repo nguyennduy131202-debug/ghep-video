@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
-  "date": "2026-12-24T06:13:16.715Z",
-  "notes": "Giao diện mới, một màn hình. Sửa nút phụ đề tự động. Thêm tự cập nhật.",
+  "version": "1.2.0",
+  "date": "2026-12-24T15:53:57.315Z",
+  "notes": "Chữ chạy theo giọng nói: ô màu chạy theo từ, đổi màu, tô dần, hiện dần. Chọn thẳng file mp3, mp4, không cần tạo thư mục.",
   "tools": 1,
-  "file": "goi/ghep-video-1.1.0.gz",
-  "size": 77526,
-  "sha256": "3410bd6e5f34b8cc3c58a70053db2374697254a68e6f12958f1aaa499a627e19"
+  "file": "goi/ghep-video-1.2.0.gz",
+  "size": 159840,
+  "sha256": "2e42aa62dd12369f3d265a8b39b21e7b1cea573419e3968554e6ba14fce3a06d"
 }
