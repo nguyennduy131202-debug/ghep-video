@@ -1,9 +1,9 @@
 {
-  "version": "1.3.1",
-  "date": "2026-12-24T17:25:14.231Z",
-  "notes": "Sticker kéo thả (124 mẫu và ảnh riêng của bạn), 13 khung cho Reels, thu phóng và dời video trong khung, nút chép cho cả lô. Xuất nhanh hơn khi thu nhỏ cửa sổ, và nhanh hẳn trên máy có tên người dùng có dấu.",
+  "version": "1.4.0",
+  "date": "2026-12-25T13:31:14.526Z",
+  "notes": "Sửa lỗi mất phụ đề ở đoạn cuối khi có nhạc nền hoặc nói nhanh. Nút Phụ đề cả lô nghe hết mọi video. Thêm logo mờ. Từng clip hình hiện trên dòng thời gian: đổi thứ tự, cắt, tách, đổi clip, phóng to riêng, chọn clip chạy đầu.",
   "tools": 1,
-  "file": "goi/ghep-video-1.3.1.gz",
-  "size": 1037316,
-  "sha256": "c55371f4892b09ff02be0f1ea42c583648c292ac24771fa858427fc7857caee3"
+  "file": "goi/ghep-video-1.4.0.gz",
+  "size": 1048076,
+  "sha256": "728f66c13174f726a34f34e55cf816e8f2b6f3e8eb0c52e021f70a03994930b1"
 }
