@@ -1,9 +1,9 @@
 {
-  "version": "1.4.0",
-  "date": "2026-12-25T13:31:14.526Z",
-  "notes": "Sửa lỗi mất phụ đề ở đoạn cuối khi có nhạc nền hoặc nói nhanh. Nút Phụ đề cả lô nghe hết mọi video. Thêm logo mờ. Từng clip hình hiện trên dòng thời gian: đổi thứ tự, cắt, tách, đổi clip, phóng to riêng, chọn clip chạy đầu.",
+  "version": "1.5.0",
+  "date": "2026-12-26T05:57:18.181Z",
+  "notes": "Giao diện mới, chuông thông báo, chạy được trên card NVIDIA đời cũ để đỡ tốn CPU",
   "tools": 1,
-  "file": "goi/ghep-video-1.4.0.gz",
-  "size": 1048076,
-  "sha256": "728f66c13174f726a34f34e55cf816e8f2b6f3e8eb0c52e021f70a03994930b1"
+  "file": "goi/ghep-video-1.5.0.gz",
+  "size": 1054729,
+  "sha256": "c031c3da37118472c7726739f95d6720f2f301d1834d2390f5dc9dec1f4ade65"
 }
